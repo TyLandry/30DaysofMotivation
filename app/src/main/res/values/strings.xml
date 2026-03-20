@@ -1,0 +1,128 @@
+<resources>
+    <string name="app_name">30 Days of Motivation</string>
+
+    <!-- Day 1 -->
+    <string name="motivation_title_1">Believe in Yourself</string>
+    <string name="motivation_quote_1">"The only person you are destined to become is the person you decide to be." - Ralph Waldo Emerson</string>
+
+    <!-- Day 2 -->
+    <string name="motivation_title_2">Take Action Today</string>
+    <string name="motivation_quote_2">"The secret of getting ahead is getting started." - Mark Twain</string>
+
+    <!-- Day 3 -->
+    <string name="motivation_title_3">Embrace Challenges</string>
+    <string name="motivation_quote_3">"Challenges are what make life interesting and overcoming them is what makes life meaningful." - Joshua Marine</string>
+
+    <!-- Day 4 -->
+    <string name="motivation_title_4">Stay Positive</string>
+    <string name="motivation_quote_4">"Keep your face always toward the sunshine—and shadows will fall behind you." - Walt Whitman</string>
+
+    <!-- Day 5 -->
+    <string name="motivation_title_5">Never Give Up</string>
+    <string name="motivation_quote_5">"Our greatest weakness lies in giving up. The most certain way to succeed is always to try just one more time." - Thomas Edison</string>
+
+    <!-- Day 6 -->
+    <string name="motivation_title_6">Dream Big</string>
+    <string name="motivation_quote_6">"The future belongs to those who believe in the beauty of their dreams." - Eleanor Roosevelt</string>
+
+    <!-- Day 7 -->
+    <string name="motivation_title_7">Be Courageous</string>
+    <string name="motivation_quote_7">"Courage is not the absence of fear, but the triumph over it." - Nelson Mandela</string>
+
+    <!-- Day 8 -->
+    <string name="motivation_title_8">Begin Your Journey</string>
+    <string name="motivation_quote_8">"The only impossible journey is the one you never begin." - Tony Robbins</string>
+
+    <!-- Day 9 -->
+    <string name="motivation_title_9">Stay Consistent</string>
+    <string name="motivation_quote_9">"Success is the sum of small efforts repeated day in and day out." - Robert Collier</string>
+
+    <!-- Day 10 -->
+    <string name="motivation_title_10">Practice Gratitude</string>
+    <string name="motivation_quote_10">"Gratitude turns what we have into enough." - Aesop</string>
+
+    <!-- Day 11 -->
+    <string name="motivation_title_11">Learn from Failure</string>
+    <string name="motivation_quote_11">"Failure is simply the opportunity to begin again, this time more intelligently." - Henry Ford</string>
+
+    <!-- Day 12 -->
+    <string name="motivation_title_12">Take Risks</string>
+    <string name="motivation_quote_12">"Life is either a daring adventure or nothing at all." - Helen Keller</string>
+
+    <!-- Day 13 -->
+    <string name="motivation_title_13">Be Persistent</string>
+    <string name="motivation_quote_13">"It does not matter how slowly you go as long as you do not stop." - Confucius</string>
+
+    <!-- Day 14 -->
+    <string name="motivation_title_14">Create Your Path</string>
+    <string name="motivation_quote_14">"Do not go where the path may lead, go instead where there is no path and leave a trail." - Ralph Waldo Emerson</string>
+
+    <!-- Day 15 -->
+    <string name="motivation_title_15">Overcome Obstacles</string>
+    <string name="motivation_quote_15">"The greater the obstacle, the more glory in overcoming it." - Molière</string>
+
+    <!-- Day 16 -->
+    <string name="motivation_title_16">Stay Focused</string>
+    <string name="motivation_quote_16">"Concentrate all your thoughts upon the work in hand. The sun\'s rays do not burn until brought to a focus." - Alexander Graham Bell</string>
+
+    <!-- Day 17 -->
+    <string name="motivation_title_17">Think Positively</string>
+    <string name="motivation_quote_17">"Once you replace negative thoughts with positive ones, you\'ll start having positive results." - Willie Nelson</string>
+
+    <!-- Day 18 -->
+    <string name="motivation_title_18">Take Control</string>
+    <string name="motivation_quote_18">"You are never too old to set another goal or to dream a new dream." - C.S. Lewis</string>
+
+    <!-- Day 19 -->
+    <string name="motivation_title_19">Be Patient</string>
+    <string name="motivation_quote_19">"Patience, persistence and perspiration make an unbeatable combination for success." - Napoleon Hill</string>
+
+    <!-- Day 20 -->
+    <string name="motivation_title_20">Make It Happen</string>
+    <string name="motivation_quote_20">"The way to get started is to quit talking and begin doing." - Walt Disney</string>
+
+    <!-- Day 21 -->
+    <string name="motivation_title_21">Stay Determined</string>
+    <string name="motivation_quote_21">"The difference between a successful person and others is not a lack of strength, not a lack of knowledge, but rather a lack in will." - Vince Lombardi</string>
+
+    <!-- Day 22 -->
+    <string name="motivation_title_22">Choose Happiness</string>
+    <string name="motivation_quote_22">"Happiness is not something ready made. It comes from your own actions." - Dalai Lama</string>
+
+    <!-- Day 23 -->
+    <string name="motivation_title_23">Build Your Future</string>
+    <string name="motivation_quote_23">"The best time to plant a tree was 20 years ago. The second best time is now." - Chinese Proverb</string>
+
+    <!-- Day 24 -->
+    <string name="motivation_title_24">Keep Moving Forward</string>
+    <string name="motivation_quote_24">"Don\'t watch the clock; do what it does. Keep going." - Sam Levenson</string>
+
+    <!-- Day 25 -->
+    <string name="motivation_title_25">Find Your Strength</string>
+    <string name="motivation_quote_25">"Strength does not come from physical capacity. It comes from an indomitable will." - Mahatma Gandhi</string>
+
+    <!-- Day 26 -->
+    <string name="motivation_title_26">Create Change</string>
+    <string name="motivation_quote_26">"Be the change that you wish to see in the world." - Mahatma Gandhi</string>
+
+    <!-- Day 27 -->
+    <string name="motivation_title_27">Trust the Process</string>
+    <string name="motivation_quote_27">"Trust the process. Your time is coming. Just do the work and the results will handle themselves." - Tony Gaskins</string>
+
+    <!-- Day 28 -->
+    <string name="motivation_title_28">Live Fully</string>
+    <string name="motivation_quote_28">"The purpose of life is to live it, to taste experience to the utmost, to reach out eagerly and without fear for newer and richer experience." - Eleanor Roosevelt</string>
+
+    <!-- Day 29 -->
+    <string name="motivation_title_29">Inspire Others</string>
+    <string name="motivation_quote_29">"As we let our own light shine, we unconsciously give other people permission to do the same." - Marianne Williamson</string>
+
+    <!-- Day 30 -->
+    <string name="motivation_title_30">Celebrate Your Journey</string>
+    <string name="motivation_quote_30">"Success is not final, failure is not fatal: it is the courage to continue that counts." - Winston Churchill</string>
+
+    <!-- Helper strings -->
+    <string name="day_label">Day %1$d</string>
+    <string name="expand_button_content_description">See more or less information about this motivation</string>
+</resources>
+
